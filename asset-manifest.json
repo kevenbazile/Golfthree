@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Golfthree/static/css/main.e6c13ad2.css",
+    "main.js": "/Golfthree/static/js/main.5df318b2.js",
+    "static/js/453.1d8db64a.chunk.js": "/Golfthree/static/js/453.1d8db64a.chunk.js",
+    "index.html": "/Golfthree/index.html",
+    "main.e6c13ad2.css.map": "/Golfthree/static/css/main.e6c13ad2.css.map",
+    "main.5df318b2.js.map": "/Golfthree/static/js/main.5df318b2.js.map",
+    "453.1d8db64a.chunk.js.map": "/Golfthree/static/js/453.1d8db64a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.5df318b2.js"
+  ]
+}
